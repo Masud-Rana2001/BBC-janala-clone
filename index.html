@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BBC Bangla || News Home and abroad</title>
+  <!-- favicon  -->
+  <link rel="shortcut icon" href="./assets/bbc-fav-icon.png" type="image/x-icon">
+
+  <!-- font awesome  -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- daisy UI and tailwind css  -->
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+
+  <!-- google font  -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Bengali:wght@100..900&display=swap" rel="stylesheet">
+
+  <!-- external css file  -->
+  <link rel="stylesheet" href="./style.css">
+
+</head>
+
+<body>
+  <header>
+    <div class="bg-[#B80000] ">
+      <div class="max-w-[1180px] mx-auto py-1">
+        <a href="#">
+          <img src="./assets/logo.png" alt="">
+        </a>
+      </div>
+    </div>
+    <nav class="max-w-[1180px] mx-auto">
+      <ul id="categories-container" class="flex space-x-4 border-b border-gray-300 flex-wrap">
+
+      </ul>
+    </nav>
+  </header>
+
+
+  <main class="max-w-[1180px] mx-auto py-1 my-5">
+    <section class="grid grid-cols-1 sm:grid-cols-4  gap-5">
+
+      <section id="newsContainer" class="grid grid-cols-2 sm:grid-cols-3  md:grid-cols-4 gap-5   sm:col-span-3 order-2 sm:order-1">
+      </section>
+
+      <aside class="sm:col-span-1  order-1 sm:order-2 border mt-2  rounded-lg border-gray-200 overflow-hidden">
+        <div class="bg-red-500 h-auto text-white flex justify-between items-center pr-2" >
+
+          <h2 ><i class="fa-regular fa-bookmark p-3 "></i>  All Bookmarks</h2>
+          <p id="bookmarkCount" class="bg-white text-gray-900 px-2  flex justify-center items-center text-center py-0 rounded-full font-bold">0</p>
+        </div>
+        <div id="bookmarksContainer" class="space-y-3">
+          
+        </div>
+      </aside>
+
+    </section>
+  </main>
+  
+
+ 
+  <dialog id="detailsModal" class="modal modal-bottom sm:modal-middle">
+    <div class="modal-box" >
+      <div id="modalBox">
+
+      </div>
+
+      <div class="modal-action" class="modal-backdrop">
+        <form method="dialog">
+          <!-- if there is a button in form, it will close the modal -->
+          <button class="btn btn-outline btn-secondary">Close</button>
+        </form>
+      </div>
+    </div>
+  </dialog>
+
+
+
+
+  <script src="./script/index.js"></script>
+</body>
+
+</html>
